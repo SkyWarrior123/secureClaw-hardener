@@ -1,0 +1,20 @@
+[package]
+name        = "claw-hardening"
+version     = "0.1.0"
+edition     = "2021"
+description = "Applies security hardening fixes to an OpenClaw installation"
+
+[dependencies]
+claw-core   = { path = "../claw-core" }
+serde       = { workspace = true }
+serde_json  = { workspace = true }
+thiserror   = { workspace = true }
+anyhow      = { workspace = true }
+age         = { workspace = true }
+secrecy     = { workspace = true }
+chrono      = { workspace = true }
+tracing     = { workspace = true }
+walkdir     = { workspace = true }
+
+[target.'cfg(unix)'.dependencies]
+# Using std::os::unix rather than nix to keep deps minimal

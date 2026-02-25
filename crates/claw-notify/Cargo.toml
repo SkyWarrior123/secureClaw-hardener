@@ -1,0 +1,17 @@
+[package]
+name        = "claw-notify"
+version     = "0.1.0"
+edition     = "2021"
+description = "Update checking and alerting for claw-harden"
+
+[dependencies]
+claw-core   = { path = "../claw-core" }
+tokio       = { workspace = true }
+reqwest     = { workspace = true }
+serde       = { workspace = true }
+serde_json  = { workspace = true }
+thiserror   = { workspace = true }
+anyhow      = { workspace = true }
+semver      = { workspace = true }
+chrono      = { workspace = true }
+tracing     = { workspace = true }
